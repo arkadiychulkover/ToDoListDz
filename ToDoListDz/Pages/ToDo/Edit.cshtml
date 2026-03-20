@@ -1,0 +1,33 @@
+﻿@page "{id:int}"
+@model ToDoListDz.Pages.ToDo.EditModel
+
+<h2>Редактировать задачу</h2>
+
+<form method="post">
+    <input type="hidden" asp-for="Todo.Id" />
+
+    <div>
+        <label>Название</label>
+        <input asp-for="Todo.Name" />
+        <span asp-validation-for="Todo.Name" class="text-danger"></span>
+    </div>
+
+    <div>
+        <label>Описание</label>
+        <textarea asp-for="Todo.Content"></textarea>
+        <span asp-validation-for="Todo.Content" class="text-danger"></span>
+    </div>
+
+    <div>
+        <label>
+            <input asp-for="Todo.IsComplete" />
+            Выполнено
+        </label>
+    </div>
+
+    <button type="submit">Сохранить</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

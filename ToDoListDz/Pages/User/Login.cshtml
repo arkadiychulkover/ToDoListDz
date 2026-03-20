@@ -1,0 +1,21 @@
+﻿@page
+@model ToDoListDz.Pages.User.LoginModel
+@{
+}
+
+<h2>Логин</h2>
+
+<form method="post">
+    <div>
+        <label>Имя</label>
+        <input asp-for="user.Name" />
+    </div>
+
+    <div>
+        <label>Пароль</label>
+        <input asp-for="user.Password" type="password" />
+    </div>
+
+    <button type="submit">Залогинится</button>
+</form>
+<a asp-page="/User/Register">Регистрация</a>

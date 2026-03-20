@@ -1,0 +1,25 @@
+﻿@page
+@model ToDoListDz.Pages.ToDo.CreateCardModel
+
+<h2>Создать задачу</h2>
+
+<form method="post">
+    <div>
+        <label>Название</label>
+        <input asp-for="todo.Name" />
+    </div>
+
+    <div>
+        <label>Описание</label>
+        <textarea asp-for="todo.Content"></textarea>
+    </div>
+
+    <div>
+        <label>
+            <input asp-for="todo.IsComplete" />
+            Выполнено
+        </label>
+    </div>
+
+    <button type="submit">Создать</button>
+</form>
